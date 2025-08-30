@@ -1,0 +1,3 @@
+telegram-python-bot==20.0
+sqlite3
+```

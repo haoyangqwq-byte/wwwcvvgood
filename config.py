@@ -1,0 +1,2 @@
+TOKEN = 'YOUR_TELEGRAM_BOT_TOKEN'
+ADMIN_IDS = [123456789, 987654321]  # Replace with actual admin user IDs
